@@ -327,21 +327,6 @@ const clearActionResults = () => {
             </div>
           </div>
 
-          <!-- Content Information -->
-          <div class="data-section">
-            <h3>Content/Preferences Information</h3>
-            <div class="data-grid">
-              <div class="data-item">
-                <label>Preferences Available:</label>
-                <span>{{ formatValue(sdkData.content.prefsAvailable) }}</span>
-              </div>
-              <div class="data-item">
-                <label>Preferences Type:</label>
-                <span>{{ formatValue(sdkData.content.prefsType) }}</span>
-              </div>
-            </div>
-          </div>
-
           <!-- System Information -->
           <div class="data-section">
             <h3>System Information</h3>
