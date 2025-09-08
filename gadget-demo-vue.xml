@@ -24,7 +24,7 @@
     <UserPref name="ForeColor" datatype="hidden"/>
     <UserPref name="BackColor" datatype="hidden"/>
   </ModulePrefs>
-  <Content type="html"><![CDATA[<link rel="stylesheet" crossorigin href="https://RevelDigital.github.io/gadget-demo-vue/assets/index-CrXw9O2d.css"><script type="module" crossorigin src="https://RevelDigital.github.io/gadget-demo-vue/assets/index-BU58vJol.js"></script><body>
+  <Content type="html"><![CDATA[<link rel="stylesheet" crossorigin href="https://RevelDigital.github.io/gadget-demo-vue/assets/index-B3HQxXlG.css"><script type="module" crossorigin src="https://RevelDigital.github.io/gadget-demo-vue/assets/index-OC2eeOkF.js"></script><body>
     <div id="app"></div>
   </body>]]></Content>
 </Module>
