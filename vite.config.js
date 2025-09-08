@@ -6,6 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: 'https://RevelDigital.github.io/gadget-demo-vue/',
   plugins: [
     vue(),
     vueDevTools(),

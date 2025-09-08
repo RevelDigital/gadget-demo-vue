@@ -1,0 +1,33 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main # or master, depending on your default branch
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js (if applicable for building)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20.x' # Adjust as needed for your project
+
+      - name: Install dependencies (if applicable)
+        run: npm install # Or yarn install, etc.
+
+      - name: Build static site (if applicable)
+        run: npm run build # Or your specific build command
+
+      - name: Gadgetizer
+        run: npx @reveldigital/gadgetizer@latest --build-only
+        
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist # Or your output directory, e.g., ./dist, ./public
