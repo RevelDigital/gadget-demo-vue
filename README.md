@@ -1,6 +1,22 @@
-# gadget-demo-vue
+# Gadget Demo Vue
 
-This template should help get you started developing with Vue 3 in Vite.
+A Vue 3 demonstration project showcasing integration with the Revel Digital Client SDK. This project demonstrates how to build interactive gadgets (widgets) for digital signage displays using Vue.js and the Revel Digital platform.
+
+## About This Repository
+
+This is a **template repository** that serves as a starting point for developing Vue-based gadgets for Revel Digital. 
+
+**Important Notes:**
+- This repository does **not accept pull requests**
+- To use this template, please **fork** this repository or **copy** the code to your own project
+- Customize the code according to your specific gadget requirements
+
+## Features
+
+- Vue 3 with Composition API
+- Vite for fast development and building
+- Integration with Revel Digital Client SDK
+- Ready-to-use gadget template structure
 
 ## Recommended IDE Setup
 
@@ -25,5 +41,5 @@ npm run dev
 ### Compile and Minify for Production
 
 ```sh
-npm run build
+npm run build:gadget
 ```
